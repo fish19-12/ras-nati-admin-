@@ -1,0 +1,108 @@
+.header {
+  height: 70px;
+  background: #0a0a0a;
+  border-bottom: 1px solid #1f1f1f;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 20px;
+  color: white;
+  position: fixed;
+  top: 0;
+  left: 260px; /* desktop sidebar width */
+  right: 0;
+  z-index: 1100;
+  box-sizing: border-box;
+}
+
+/* Left: Hamburger + Title */
+.left {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  min-width: 0;
+}
+
+.left h1 {
+  font-size: 20px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* Hamburger Menu */
+.menu {
+  font-size: 28px; /* bigger icon */
+  cursor: pointer;
+  display: none; /* hide on desktop */
+  padding: 12px; /* bigger tap area */
+  border-radius: 10px;
+  background: #181818; /* visible background */
+  color: #facc15;
+  z-index: 1200; /* above overlay */
+  transition:
+    background 0.2s,
+    color 0.2s;
+}
+
+.menu:hover {
+  background: #facc15;
+  color: black;
+}
+
+/* Right: Notification */
+.right {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  flex-shrink: 0;
+}
+
+.notification {
+  position: relative;
+  font-size: 20px;
+  cursor: pointer;
+  padding: 8px;
+  border-radius: 10px;
+  background: #181818;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: 0.2s;
+}
+
+.notification:hover {
+  background: #facc15;
+  color: black;
+}
+
+/* Badge for notifications */
+.badge {
+  position: absolute;
+  top: -5px;
+  right: -5px;
+  background: #f87171; /* red badge */
+  color: white;
+  font-size: 10px;
+  font-weight: bold;
+  padding: 2px 5px;
+  border-radius: 50%;
+}
+
+/* Mobile: make hamburger visible and header full width */
+@media (max-width: 900px) {
+  .header {
+    left: 0;
+    width: 100%;
+  }
+
+  .menu {
+    display: flex; /* show menu on mobile */
+    align-items: center;
+    justify-content: center;
+  }
+
+  .left h1 {
+    font-size: 18px;
+  }
+}
