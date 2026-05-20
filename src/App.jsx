@@ -4,6 +4,8 @@ import Dashboard from "./admin/pages/Dashboard";
 import AdminGallery from "./admin/pages/Gallery";
 import AdminBookings from "./admin/pages/Bookings";
 import AdminReviews from "./admin/pages/Reviews";
+import Tutorials from "./admin/pages/Tutorials";
+
 import Login from "./admin/pages/Login";
 import ProtectedRoute from "./admin/components/ProtectedRoute";
 
@@ -31,6 +33,7 @@ function App() {
           <Route path="gallery" element={<AdminGallery />} />
           <Route path="bookings" element={<AdminBookings />} />
           <Route path="reviews" element={<AdminReviews />} />
+          <Route path="/admin/tutorials" element={<Tutorials />} />
         </Route>
 
         {/* Catch all unknown routes */}
